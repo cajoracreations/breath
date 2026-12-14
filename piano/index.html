@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn to Play on Piano: Let Everything That Has Breath | Grace in the Glitch</title>
+<meta name="description" content="Play along on piano with Let Everything That Has Breath by Grace in the Glitch: piano keyboard diagrams in time with the song, a chord chart, a simple piano score, a piano-only track and printable downloads.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<style>
+@font-face{font-family:"Great Vibes";src:url("GreatVibes-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("CormorantGaramond-VariableFont_wght.ttf") format("truetype");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Lora";src:url("Lora-VariableFont_wght.ttf") format("truetype");font-weight:400 700;font-display:swap}
+:root{--blue:#0c3375;--blue-deep:#0e5f5e;--teal:#15687c;--blue-soft:#cfe0e2;--cream:#f3efea;--cream-2:#e9ece7;--paper:#fbfaf7;--ink:#22333c;--muted:#4d5f66;--gold:#5d8491;--slate:#335668;--accent-light:#a9cbd1;--line:#d6e0de;--lh:#c9a227}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Lora",Georgia,serif;font-size:1.02rem;line-height:1.6;color:var(--ink);background:var(--cream)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .4em;color:var(--blue-deep)}
+.script{font-family:"Great Vibes",cursive;font-weight:400;color:var(--blue)}
+.wrap{width:min(1080px,100% - 1.5rem);margin-inline:auto}
+a{color:var(--teal)}
+.hero{background:radial-gradient(circle at 85% 10%,rgba(21,104,124,.12),transparent 40%),var(--cream-2);border-bottom:6px solid var(--teal);padding:1.4rem 0 1.6rem}
+.hero .wrap{display:flex;gap:1.2rem;align-items:center}
+.hero img{width:110px;height:110px;border-radius:4px;border:4px solid #fff;box-shadow:0 8px 20px rgba(51,86,104,.25);flex:none}
+.tag{display:inline-block;background:var(--teal);color:#fff;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;padding:.35em 1em;margin:0 0 .5rem}
+.hero h1{font-size:clamp(1.7rem,5vw,2.8rem);margin:0}
+.hero h1 .script{font-size:1.1em}
+.byline{margin:.1rem 0 0;color:var(--muted);font-size:.95rem}
+.back{font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:.7rem 0 0}
+.chip{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.2em .8em;font-size:.88rem}
+.chip b{color:var(--blue-deep)}
+.notice{background:#fff8e6;border:1px solid #e8d9a8;border-left:5px solid #c9a227;border-radius:8px;padding:.7rem 1rem;margin:1rem 0;font-size:.93rem}
+.player{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 4px 14px rgba(51,86,104,.08);padding:.6rem 0}
+.prow{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.play{width:46px;height:46px;border-radius:50%;border:0;background:var(--teal);color:#fff;font-size:1.2rem;cursor:pointer;flex:none}
+.play:hover{background:var(--blue-deep)}
+.seek{flex:1 1 200px;display:flex;align-items:center;gap:.5rem;font-variant-numeric:tabular-nums;font-size:.85rem;color:var(--muted)}
+.seek input{flex:1;accent-color:var(--teal)}
+.seg{display:inline-flex;border:2px solid var(--teal);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--blue-deep);font:600 .82rem "Lora",serif;padding:.45em .9em;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--teal);color:#fff}
+select{font:inherit;font-size:.85rem;border:1px solid var(--line);border-radius:6px;padding:.3em;background:#fff}
+main{padding:1rem 0 2rem}
+.views{display:grid;gap:1.2rem}
+.card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:1rem;box-shadow:0 4px 14px rgba(51,86,104,.06)}
+.visual{display:grid;grid-template-columns:1fr;gap:1rem;text-align:center}
+.nowrow{display:flex;justify-content:center;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+.now .name{font:700 2.6rem "Cormorant Garamond",serif;color:var(--blue-deep);line-height:1}
+.now svg{width:min(330px,88vw);height:auto}
+.next{opacity:.78}
+.next .name{font:600 1.6rem "Cormorant Garamond",serif;color:var(--muted)}
+.next svg{width:min(200px,60vw);height:auto}
+.lbl{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hands{font-size:.95rem;color:var(--ink);margin-top:.2rem}
+.hands b{color:var(--blue-deep)}
+.lowflag{display:none;font-size:.8rem;color:#8a6d00}
+.lowflag.on{display:block}
+.beatbar{height:6px;background:var(--cream-2);border-radius:3px;overflow:hidden;max-width:360px;margin:.4rem auto 0}
+.beatbar i{display:block;height:100%;background:var(--teal);width:0}
+.curline{font-size:1.15rem;min-height:1.8em;color:var(--ink)}
+.curline .sec{display:block;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
+.strip{display:flex;gap:.4rem;overflow-x:auto;padding:.3rem 0 .5rem;scroll-behavior:smooth}
+.strip button{flex:none;min-width:54px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:.35em .5em;font:600 .95rem "Lora",serif;color:var(--blue-deep);cursor:pointer}
+.strip button.cur{background:var(--teal);color:#fff;border-color:var(--teal)}
+.strip button.low{border-style:dashed}
+.score h3,.pscore h3{font-size:1.35rem;margin:1.1rem 0 .3rem;color:var(--teal)}
+.score h3:first-child{margin-top:0}
+.ln{display:flex;flex-wrap:wrap;column-gap:.32em;padding:.15rem .4rem;border-radius:6px;cursor:pointer}
+.ln:hover{background:var(--cream-2)}
+.ln.cur{background:var(--blue-soft)}
+.w{display:inline-flex;flex-direction:column}
+.w .c{font:700 .9rem "Lora",serif;color:var(--teal);min-height:1.3em;white-space:nowrap}
+.w .c.low{color:#8a6d00}
+.w .c.on{color:#fff;background:var(--teal);border-radius:4px;padding:0 .25em;margin-left:-.25em}
+.inst{display:flex;gap:.5rem;flex-wrap:wrap;padding:.2rem .4rem}
+.inst span{font:700 .95rem "Lora",serif;color:var(--teal);border:1px solid var(--line);border-radius:6px;padding:.1em .6em;background:#fff;cursor:pointer}
+.inst span.on{background:var(--teal);color:#fff}
+.both{grid-template-columns:1fr}
+.downloads ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.downloads a{display:flex;justify-content:space-between;gap:1rem;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:8px;padding:.6rem .9rem;color:var(--blue-deep);font-weight:600}
+.downloads a:hover{background:var(--blue-soft)}
+.downloads small{color:var(--muted);font-weight:400}
+.diags{display:flex;flex-wrap:wrap;gap:1rem 1.4rem;justify-content:center}
+.diags figure{margin:0;text-align:center}
+.diags svg{width:190px;max-width:100%}
+.diags figcaption{font-weight:700;color:var(--blue-deep)}
+.diags figcaption small{display:block;font-weight:400;color:var(--muted)}
+.legend{font-size:.88rem;color:var(--muted);text-align:center;margin:.6rem 0 0}
+.sw{display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-1px;margin:0 .2em}
+.pscore{margin-top:1.2rem}
+.pscore .sub{font-size:.9rem;color:var(--muted);margin:.2rem 0 .6rem}
+.sys{width:100%;height:auto;display:block;margin:.2rem 0 .6rem}
+footer{background:#233f4c;color:#dfe9ea;text-align:center;padding:1.4rem 1rem;font-size:.88rem}
+footer a{color:#a9cbd1}
+[hidden]{display:none!important}
+@media (min-width:900px){.both{grid-template-columns:minmax(340px,420px) 1fr;align-items:start}.both .visual{position:sticky;top:90px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <img src="cover.jpg" alt="Cover art for Let Everything That Has Breath" width="110" height="110">
+    <div>
+      <a class="back" href="../">&larr; Back to the song page</a><br>
+      <p class="tag">Learn to Play &middot; Piano</p>
+      <h1><span class="script">Let Everything</span> That Has Breath</h1>
+      <p class="byline">Grace in the Glitch &middot; Music and lyrics by Jennifer Leigh Nelson</p>
+      <div class="chips"><span class="chip">Key <b>E major</b></span><span class="chip">Tempo <b id="tempo">~152 BPM</b></span><span class="chip">Concert pitch &middot; chords E, C#m, A, B</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="player" role="region" aria-label="Player">
+  <div class="wrap prow">
+    <button class="play" id="play" aria-label="Play">&#9654;</button>
+    <div class="seek"><span id="cur">0:00</span><input id="pos" type="range" min="0" max="301" step="0.1" value="0" aria-label="Seek"><span id="dur">5:01</span></div>
+    <div class="seg" role="group" aria-label="Audio"><button id="mixFull" aria-pressed="true">Full mix</button><button id="mixPno" aria-pressed="false">Piano only</button></div>
+    <div class="seg" role="group" aria-label="View"><button data-view="visual" aria-pressed="true">Visual</button><button data-view="score" aria-pressed="false">Score</button><button data-view="both" aria-pressed="false">Both</button><button data-view="piano" aria-pressed="false">Piano score</button></div>
+    <label style="font-size:.85rem">Speed <select id="speed"><option value="0.75">0.75&times;</option><option value="0.9">0.9&times;</option><option value="1" selected>1&times;</option></select></label>
+  </div>
+</div>
+<audio id="audio" preload="metadata" src="full-mix.mp3"></audio>
+
+<main class="wrap">
+  <div class="notice"><b>Heads up:</b> these chords were <b>AI-detected</b> from the recording, so a few may be off. Chords marked <span style="color:#8a6d00;font-weight:700">?</span> are the least certain. Play piano? <a href="https://x.com/JenniferNe83522" target="_blank" rel="noopener">Tell me on X</a> what you hear and I'll fix the chart. Piano-only track: the official Suno keyboard stem.</div>
+
+  <div class="views" id="views">
+    <section class="card visual" id="visual" aria-label="Visual view">
+      <div class="nowrow">
+        <div class="now"><div class="lbl">Now</div><div class="name" id="nowName">E</div><div id="nowDiag"></div><div class="hands" id="nowHands"></div></div>
+        <div class="next"><div class="lbl">Next</div><div class="name" id="nextName">C#m</div><div id="nextDiag"></div><div class="hands" id="nextHands"></div></div>
+      </div>
+      <div class="lowflag" id="lowflag">This chord is a low-confidence guess.</div>
+      <div class="beatbar" aria-hidden="true"><i id="beat"></i></div>
+      <div class="curline" id="curline" aria-live="polite"></div>
+      <div class="strip" id="strip" aria-label="Chord timeline"></div>
+      <p class="legend"><span class="sw" style="background:#15687c"></span>chord tone <span class="sw" style="background:#e2b93b;border:1px solid #8a6d00"></span>left-hand bass note &middot; suggested right hand: the three chord tones</p>
+    </section>
+    <section class="card score" id="score" aria-label="Score view" hidden></section>
+  </div>
+
+  <section class="card pscore" id="pscore" aria-label="Piano score" hidden>
+    <h2 style="font-size:1.6rem">Piano score</h2>
+    <p class="sub"><b>AI-detected transcription</b> of the Suno keyboard stem, simplified and lined up to eighth notes. It is a rough guide to what the keyboard plays, not an official score. Key of E major (4 sharps), 4/4. Click a bar to jump there. The bar playing now is highlighted.</p>
+    <div id="systems"></div>
+  </section>
+
+  <section class="card" style="margin-top:1.2rem">
+    <h2 style="font-size:1.6rem">Chords in this song</h2>
+    <div class="diags" id="diags"></div>
+    <p class="legend">Concert key, E major. Right hand: play the teal chord tones. Left hand: play the bass note marked in gold, one or two octaves lower. A slash chord like C#m/E means C#m with E in the bass. Play along about 152 beats a minute, or half that if it feels better (76).</p>
+  </section>
+
+  <section class="card downloads" style="margin-top:1.2rem">
+    <h2 style="font-size:1.6rem">Downloads</h2>
+    <ul>
+      <li><a href="let-everything-that-has-breath-piano-chord-sheet.pdf" download>Printable piano chord sheet (key of E) <small>PDF</small></a></li>
+      <li><a href="let-everything-that-has-breath-piano-chordpro.txt" download>ChordPro chart (key of E) <small>TXT</small></a></li>
+      <li><a href="let-everything-that-has-breath-piano-only.mp3" download>Piano-only track <small>MP3</small></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Music and Lyrics by Jennifer Leigh Nelson &copy; 2026 Cajora Creations, LLC. All rights reserved.</p>
+  <p>Music created with Suno AI. Chords AI-detected from Jennifer&#8217;s Suno stems; piano track is the official Suno keyboard stem. <a href="../">Back to the song page</a></p>
+</footer>
+
+<script src="piano-data.js"></script>
+<script>
+(function(){
+var S=window.SONG, A=document.getElementById('audio');
+var N=['C','C#','D','Eb','E','F','F#','G','Ab','A','Bb','B'];
+var WHITES=[0,2,4,5,7,9,11];
+document.getElementById('tempo').textContent='~'+S.tempo+' BPM';
+function nm(c){return c.label+(c.low?'?':'')}
+function tonesTxt(c){return c.tones.map(function(t){return N[t]}).join(' ')}
+// piano keyboard diagram, two octaves
+function kb(c){
+  var w=20,h=78,x0=2,y0=4,whites=[],blacks=[],wi=0;
+  for(var k=0;k<24;k++){var pc=k%12;if(WHITES.indexOf(pc)>=0){whites.push([k,x0+wi*w]);wi++}else blacks.push([k,x0+wi*w-w*0.32])}
+  var bass=N.indexOf(c.bass);
+  var o='<svg viewBox="0 0 '+(x0*2+14*w)+' '+(y0+h+4)+'" role="img" aria-label="Piano keyboard diagram for '+nm(c)+', left hand '+c.bass+'">';
+  whites.forEach(function(a){var pc=a[0]%12,on=c.tones.indexOf(pc)>=0,x=a[1];
+    o+='<rect x="'+x+'" y="'+y0+'" width="'+w+'" height="'+h+'" fill="'+(on?'#15687c':'#fff')+'" stroke="#22333c" stroke-width="1"/>';
+    if(on) o+='<text x="'+(x+w/2)+'" y="'+(y0+h-18)+'" font-size="10" text-anchor="middle" fill="#fff">'+N[pc]+'</text>';
+    if(pc===bass) o+='<circle cx="'+(x+w/2)+'" cy="'+(y0+h-8)+'" r="5" fill="#e2b93b" stroke="#8a6d00"/>';
+  });
+  blacks.forEach(function(a){var pc=a[0]%12,on=c.tones.indexOf(pc)>=0,x=a[1],bw=w*0.64,bh=h*0.6;
+    o+='<rect x="'+x+'" y="'+y0+'" width="'+bw+'" height="'+bh+'" fill="'+(on?'#7fc4d1':'#22333c')+'" stroke="#22333c" stroke-width="1"/>';
+    if(on) o+='<text x="'+(x+bw/2)+'" y="'+(y0+bh-14)+'" font-size="9" text-anchor="middle" fill="#22333c">'+N[pc]+'</text>';
+    if(pc===bass) o+='<circle cx="'+(x+bw/2)+'" cy="'+(y0+bh-6)+'" r="4.5" fill="#e2b93b" stroke="#8a6d00"/>';
+  });
+  return o+'</svg>';
+}
+function hands(c){return 'R.H. <b>'+tonesTxt(c)+'</b> &middot; L.H. <b>'+c.bass+'</b>'+(c.slash?' (bass note, not the root)':'')}
+function chordAt(t){var C=S.chords;for(var i=0;i<C.length;i++){if(t<C[i].e)return i}return C.length-1}
+var strip=document.getElementById('strip');
+function buildStrip(){strip.innerHTML='';S.chords.forEach(function(c,i){var b=document.createElement('button');b.textContent=nm(c);if(c.low)b.classList.add('low');b.title=fmt(c.s);b.onclick=function(){seek(c.s)};strip.appendChild(b)})}
+var score=document.getElementById('score'), lineEls=[], chordEls=[];
+function buildScore(){
+  score.innerHTML='';lineEls=[];chordEls=[];
+  S.sections.forEach(function(sec){
+    var h=document.createElement('h3');h.textContent=sec.name;score.appendChild(h);
+    if(sec.inst){var d=document.createElement('div');d.className='inst';
+      sec.bars.forEach(function(b){var sp=document.createElement('span');sp.textContent=b.label+(b.low?'?':'');sp.onclick=function(){seek(b.s)};d.appendChild(sp);chordEls.push({el:sp,s:b.s})});
+      score.appendChild(d);lineEls.push({el:d,s:sec.s,e:sec.e,sec:sec.name,text:'(instrumental)'});
+    } else sec.lines.forEach(function(L){
+      var d=document.createElement('div');d.className='ln';d.title='Jump here';d.onclick=function(){seek(L.s)};
+      var at={};L.ch.forEach(function(c){at[c.w]=(at[c.w]||[]).concat([c])});
+      L.words.forEach(function(w,i){var sp=document.createElement('span');sp.className='w';
+        var c=document.createElement('span');c.className='c';
+        if(at[i]){c.textContent=at[i].map(function(x){return x.label+(x.low?'?':'')}).join(' ');if(at[i].some(function(x){return x.low}))c.classList.add('low');chordEls.push({el:c,s:i===0?L.s:L.wt[i]})}
+        var t=document.createElement('span');t.textContent=w;sp.appendChild(c);sp.appendChild(t);d.appendChild(sp)});
+      score.appendChild(d);lineEls.push({el:d,s:L.s,e:L.e,sec:sec.name,text:L.text});
+    });
+  });
+  chordEls.sort(function(a,b){return a.s-b.s});
+}
+function buildDiags(){var seen={},o='';S.chords.forEach(function(c){if(seen[c.label]||(c.low&&!c.slash))return;seen[c.label]=1;
+  o+='<figure>'+kb(c)+'<figcaption>'+c.label+'<small>R.H. '+tonesTxt(c)+' &middot; L.H. '+c.bass+'</small></figcaption></figure>'});
+  document.getElementById('diags').innerHTML=o}
+
+// ---- piano score (grand staff) ----
+var SC=S.score, systems=[];
+var LETTER={0:0,1:0,2:1,3:1,4:2,5:3,6:3,7:4,8:4,9:5,10:5,11:6};
+var SHARP={1:1,3:1,6:1,8:1,10:1}; // C#, D#, F#, G#, A# get a sharp
+function staffPos(p,clef){var d=(Math.floor(p/12)-1)*7+LETTER[p%12];return clef==='T'?d-30:d-18} // 0 = bottom line
+function buildPianoScore(){
+  var host=document.getElementById('systems');host.innerHTML='';systems=[];
+  var G=SC.grid, db=SC.downbeat0, nBars=Math.ceil((G.length-db)/8);
+  var mobile=window.innerWidth<700, per=mobile?2:4, sp=mobile?9:8;
+  for(var b0=0;b0<nBars;b0+=per){
+    var nb=Math.min(per,nBars-b0);
+    var W=mobile?520:1000, left=mobile?62:70, barW=(W-left-10)/nb;
+    var tTop=34, bTop=tTop+4*sp+46, H=bTop+4*sp+30;
+    var s0=db+b0*8, s1=s0+nb*8;
+    var t0=G[Math.min(s0,G.length-1)], t1=s1<G.length?G[s1]:G[G.length-1]+SC.step;
+    var o='<svg class="sys" viewBox="0 0 '+W+' '+H+'" data-b0="'+b0+'">';
+    o+='<rect class="hl" x="0" y="0" width="0" height="0" fill="#cfe0e2" opacity=".8"/>';
+    for(var L=0;L<5;L++){o+='<line x1="'+(left-34)+'" x2="'+(W-10)+'" y1="'+(tTop+L*sp)+'" y2="'+(tTop+L*sp)+'" stroke="#22333c" stroke-width=".8"/>';
+      o+='<line x1="'+(left-34)+'" x2="'+(W-10)+'" y1="'+(bTop+L*sp)+'" y2="'+(bTop+L*sp)+'" stroke="#22333c" stroke-width=".8"/>'}
+    o+='<line x1="'+(left-34)+'" x2="'+(left-34)+'" y1="'+tTop+'" y2="'+(bTop+4*sp)+'" stroke="#22333c" stroke-width="1.2"/>';
+    o+='<text x="'+(left-31)+'" y="'+(tTop+3.6*sp)+'" font-size="'+(sp*4.2)+'" font-family="serif" fill="#22333c">&#119070;</text>';
+    o+='<text x="'+(left-31)+'" y="'+(bTop+2.6*sp)+'" font-size="'+(sp*3.2)+'" font-family="serif" fill="#22333c">&#119074;</text>';
+    // key signature: 4 sharps
+    var ksT=[0,3,1,4], ksB=[2,5,3,6];
+    for(var q=0;q<4;q++){var kx=left-12+q*6.5;
+      o+='<text x="'+kx+'" y="'+(tTop+4*sp-ksT[q]*sp/2+3)+'" font-size="'+(sp*2.2)+'" fill="#22333c">&#9839;</text>';
+      o+='<text x="'+kx+'" y="'+(bTop+4*sp-ksB[q]*sp/2+3)+'" font-size="'+(sp*2.2)+'" fill="#22333c">&#9839;</text>'}
+    var xOf=function(slot){var bi=Math.floor((slot-s0)/8), k=(slot-s0)-bi*8;return left+bi*barW+8+k*(barW-12)/8};
+    for(var b=0;b<=nb;b++){var bx=left+b*barW;o+='<line x1="'+bx+'" x2="'+bx+'" y1="'+tTop+'" y2="'+(bTop+4*sp)+'" stroke="#22333c" stroke-width="'+(b===nb?2:1)+'"/>'}
+    o+='<text x="'+(left+2)+'" y="'+(tTop-14)+'" font-size="11" fill="#4d5f66">bar '+(b0+1)+'</text>';
+    // chords above staff
+    S.chords.forEach(function(c){ if(c.s>=t0-0.05&&c.s<t1-0.05){var slot=(c.s-G[0])/SC.step+ (0); var gi=0;var best=1e9;for(var i=0;i<G.length;i++){if(Math.abs(G[i]-c.s)<best){best=Math.abs(G[i]-c.s);gi=i}}
+        o+='<text x="'+(xOf(gi)-3)+'" y="'+(tTop-14)+'" font-size="13" font-weight="700" fill="#15687c">'+nm(c)+'</text>'}});
+    var barsHave={};
+    SC.notes.forEach(function(n){
+      if(n.s<s0||n.s>=s1) return;
+      barsHave[1]=1;
+      var clef=n.h==='R'?'T':'B', top=clef==='T'?tTop:bTop, pos=staffPos(n.p,clef), x=xOf(n.s), y=top+4*sp-pos*sp/2;
+      for(var lp=-2;lp>=pos;lp-=2){o+='<line x1="'+(x-7)+'" x2="'+(x+7)+'" y1="'+(top+4*sp-lp*sp/2)+'" y2="'+(top+4*sp-lp*sp/2)+'" stroke="#22333c" stroke-width=".8"/>'}
+      for(var lp2=10;lp2<=pos;lp2+=2){o+='<line x1="'+(x-7)+'" x2="'+(x+7)+'" y1="'+(top+4*sp-lp2*sp/2)+'" y2="'+(top+4*sp-lp2*sp/2)+'" stroke="#22333c" stroke-width=".8"/>'}
+      if(SHARP[n.p%12]) o+='<text x="'+(x-13)+'" y="'+(y+3.5)+'" font-size="'+(sp*1.9)+'" fill="#22333c">&#9839;</text>';
+      o+='<ellipse cx="'+x+'" cy="'+y+'" rx="'+(sp*0.62)+'" ry="'+(sp*0.45)+'" fill="'+(clef==='T'?'#15687c':'#0c3375')+'" transform="rotate(-18 '+x+' '+y+')"/>';
+      var sx=clef==='T'?x+sp*0.58:x-sp*0.58, sy2=clef==='T'?y-sp*3:y+sp*3;
+      o+='<line x1="'+sx+'" x2="'+sx+'" y1="'+y+'" y2="'+sy2+'" stroke="'+(clef==='T'?'#15687c':'#0c3375')+'" stroke-width="1.1"/>';
+    });
+    if(!barsHave[1]) o+='<text x="'+(left+nb*barW/2)+'" y="'+((tTop+bTop+4*sp)/2+8)+'" font-size="12" text-anchor="middle" fill="#4d5f66">no keyboard playing</text>';
+    o+='</svg>';
+    var wrap=document.createElement('div');wrap.innerHTML=o;var svg=wrap.firstChild;
+    (function(t){svg.style.cursor='pointer';svg.addEventListener('click',function(){seek(t)})})(t0);
+    host.appendChild(svg);systems.push({svg:svg,t0:t0,t1:t1,s0:s0,nb:nb,left:left,barW:barW,tTop:tTop,bTop:bTop,sp:sp});
+  }
+}
+function hlScore(t){
+  systems.forEach(function(y){var r=y.svg.querySelector('.hl');
+    if(t>=y.t0&&t<y.t1){var bi=Math.floor((t-y.t0)/((y.t1-y.t0)/y.nb));bi=Math.max(0,Math.min(y.nb-1,bi));
+      r.setAttribute('x',y.left+bi*y.barW);r.setAttribute('y',y.tTop-8);r.setAttribute('width',y.barW);r.setAttribute('height',(y.bTop+4*y.sp)-(y.tTop-8)+8);}
+    else {r.setAttribute('width',0)}});
+}
+
+var playBtn=document.getElementById('play'),pos=document.getElementById('pos');
+function fmt(t){t=Math.max(0,t|0);return (t/60|0)+':'+('0'+t%60).slice(-2)}
+function seek(t){A.currentTime=t;tick(true)}
+playBtn.onclick=function(){if(A.paused)A.play();else A.pause()};
+A.onplay=function(){playBtn.innerHTML='&#10074;&#10074;';playBtn.setAttribute('aria-label','Pause');loop()};
+A.onpause=function(){playBtn.innerHTML='&#9654;';playBtn.setAttribute('aria-label','Play')};
+A.onloadedmetadata=function(){pos.max=A.duration;document.getElementById('dur').textContent=fmt(A.duration);A.playbackRate=+document.getElementById('speed').value};
+pos.oninput=function(){seek(+pos.value)};
+document.getElementById('speed').onchange=function(){A.playbackRate=+this.value;A.preservesPitch=true};
+function setMix(p){var t=A.currentTime,pl=!A.paused;A.src=p?'piano.mp3':'full-mix.mp3';A.currentTime=t;A.addEventListener('loadedmetadata',function f(){A.currentTime=t;A.removeEventListener('loadedmetadata',f);if(pl)A.play()});
+  document.getElementById('mixFull').setAttribute('aria-pressed',!p);document.getElementById('mixPno').setAttribute('aria-pressed',p)}
+document.getElementById('mixFull').onclick=function(){setMix(false)};
+document.getElementById('mixPno').onclick=function(){setMix(true)};
+var views=document.getElementById('views'),vis=document.getElementById('visual'),psc=document.getElementById('pscore');
+document.querySelectorAll('[data-view]').forEach(function(b){b.onclick=function(){var v=b.dataset.view;
+  document.querySelectorAll('[data-view]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  if(v==='piano'){views.hidden=true;psc.hidden=false}
+  else{views.hidden=false;psc.hidden=true;vis.hidden=v==='score';score.hidden=v==='visual';views.classList.toggle('both',v==='both')}
+  tick(true)}});
+var last=-1,lastLine=-1;
+function tick(force){
+  var t=A.currentTime||0;pos.value=t;document.getElementById('cur').textContent=fmt(t);
+  var i=chordAt(t),C=S.chords,c=C[i],n=C[Math.min(i+1,C.length-1)];
+  document.getElementById('beat').style.width=Math.min(100,(t-c.s)/(c.e-c.s)*100)+'%';
+  hlScore(t);
+  if(i!==last||force){last=i;
+    document.getElementById('nowName').textContent=nm(c);document.getElementById('nowDiag').innerHTML=kb(c);
+    document.getElementById('nowHands').innerHTML=hands(c);
+    document.getElementById('nextName').textContent=i+1<C.length?nm(n):'End';document.getElementById('nextDiag').innerHTML=i+1<C.length?kb(n):'';
+    document.getElementById('nextHands').innerHTML=i+1<C.length?hands(n):'';
+    var lf=document.getElementById('lowflag');lf.classList.toggle('on',!!c.low);
+    lf.textContent=c.low?'Low confidence: in this break only the voices are heard, so this chord is guessed from the melody.':'';
+    var bs=strip.children;for(var k=0;k<bs.length;k++)bs[k].classList.toggle('cur',k===i);
+    if(bs[i]&&!vis.hidden&&!views.hidden)strip.scrollLeft=bs[i].offsetLeft-strip.clientWidth/2+bs[i].clientWidth/2;
+    var ci=-1;for(var q=0;q<chordEls.length;q++){if(chordEls[q].s<=t+0.05)ci=q}
+    chordEls.forEach(function(x,q){x.el.classList.toggle('on',q===ci)});
+  }
+  var li=-1;for(var m=0;m<lineEls.length;m++){if(lineEls[m].s<=t+0.05&&t<lineEls[m].e+0.05)li=m}
+  if(li!==lastLine||force){lastLine=li;lineEls.forEach(function(x,q){x.el.classList.toggle('cur',q===li)});
+    var cl=document.getElementById('curline');
+    cl.innerHTML=li>=0?'<span class="sec"></span>':'';if(li>=0){cl.firstChild.textContent=lineEls[li].sec;cl.appendChild(document.createTextNode(lineEls[li].text))}
+    if(li>=0&&!A.paused&&!score.hidden&&!views.hidden){var r=lineEls[li].el.getBoundingClientRect();if(r.top<110||r.bottom>innerHeight-40)window.scrollBy({top:r.top-innerHeight/3,behavior:'smooth'})}
+  }
+}
+function loop(){tick();if(!A.paused)requestAnimationFrame(loop)}
+buildStrip();buildScore();buildDiags();buildPianoScore();
+var wasMobile=window.innerWidth<700;
+window.addEventListener('resize',function(){var m=window.innerWidth<700;if(m!==wasMobile){wasMobile=m;buildPianoScore();hlScore(A.currentTime||0)}});
+tick(true);
+var m=/t=(\d+(\.\d+)?)/.exec(location.hash);if(m){A.currentTime=+m[1];tick(true)}
+var vm=/view=(\w+)/.exec(location.hash);if(vm){var vb=document.querySelector('[data-view="'+vm[1]+'"]');if(vb)vb.click()}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+{title: Let Everything That Has Breath Praise the Lord}
+{artist: Grace in the Glitch}
+{key: E}
+{tempo: 152}
+{comment: Piano chart, concert key (E major). Chords AI-detected from the recording; slash chords from the bass stem. Pianists, please suggest fixes!}
+{comment: Music and Lyrics by Jennifer Leigh Nelson (c) 2026 Cajora Creations, LLC}
+
+{comment: Intro}
+[E] [C#m/E]
+
+{comment: Verse 1}
+[C#m/E]From the dawn [E]to the dusk
+[E]You are holy
+[E]You are just
+[E]Every heartbeat
+[C#m]Every breath
+[C#m]Sings a story [A]of Your faithfulness
+
+{comment: Verse 1 (part 2)}
+[A]Trumpet [E]calling in the sky
+[E]Drums of thunder rolling high
+[E]Every [C#m]banner lifted [E/C#]up
+[E/C#]To the [A]name that overflows the cup
+
+{comment: Pre-Chorus}
+[A]All [B]creation in [A]one voice
+[A]Every nation
+[C#m]Every tongue [B]rejoices
+
+{comment: Chorus}
+[B]Let everything that [E]has breath praise the Lord
+[E]Let everything that [C#m]has breath praise the Lord [A](praise the Lord)
+[A]From the heights [E]of heaven to the ocean floor
+[E]Let [B]everything that [E]has breath [B]praise the Lord
+[C#m]Praise the Lord
+[A]Praise the [E]Lord
+
+{comment: Instrumental}
+[E] [B] [C#m] [A]
+
+{comment: Verse 2}
+[A]From the harp [E]and the strings
+[E]To the dance of joyful kings
+[E]From the clash [C#m]of cymbals bright
+[C#m]To the quiet [A]of the midnight light
+
+{comment: Verse 2 (part 2)}
+[A]In [E]the valley
+[E]On the throne
+[E]In the crowd and all alone
+[E]Every [C#m]moment
+[C#m]Every sound
+[C#m]Bows [A]before the [B]glory all around
+
+{comment: Pre-Chorus}
+[B]All creation in one [A]voice
+[A]Every nation
+[C#m]Every tongue [B]rejoices
+
+{comment: Instrumental}
+[B]
+
+{comment: Chorus}
+[B]Let everything that [E]has breath praise the Lord
+[E]Let [B]everything that [C#m]has breath praise the Lord [A](hallelujah)
+[A]From the heights [E]of heaven to the ocean floor
+[E]Let [B]everything that has breath praise the Lord
+[C#m]Praise the Lord
+[A]Praise the [E]Lord
+
+{comment: Instrumental}
+[E]
+
+{comment: Bridge}
+[E]Sun [C#m]and moon
+[C#m]Lift [E]up Your name (lift it high)
+[E]Stars [C#m]and storms
+[C#m]Declare [A]Your [E]fame
+[E]Every [C#m]season
+[A]Joy [E]and pain
+[E]Still [A]this [B]song [C#m][A]remains
+[A]This [E/C#]song remains
+
+{comment: Bridge (part 2)}
+[C#m]Praise Him in the battle
+[C#m]Praise Him in the calm
+[B]Praise Him in the silence
+[B]Praise Him with a shout [A]and psalm
+[A]Praise Him with the strong
+[A]Praise Him with the weak
+[A]Every [C#m]heart awakened now [B]will [A]sing
+
+{comment: Chorus}
+[A]Let everything that [B?]has breath praise the Lord
+[B?]Let [E?]everything that has breath praise [C#m?]the Lord (oh we [A?]praise)
+[A?]From the [E]heights of heaven to the ocean floor
+[E]Let [B]everything that has breath praise the Lord
+[B]Praise the [C#m]Lord
+[C#m]Praise the Lord
+
+{comment: Final Chorus}
+[A]Let everything that [E]has breath praise the [B]Lord
+[B]Let everything that [C#m]has breath praise the Lord [A](hallelujah)
+[A]From the rising [E]sun to forevermore
+[E]Let [B]everything that has breath praise the Lord
+[C#m]Praise the [A]Lord
+[A]Praise the [E]Lord [B](yeah)
+[B]Praise the [C#m]Lord
+
+{comment: Outro}
+[C#m] [A] [E] [B] [C#m] [A]
