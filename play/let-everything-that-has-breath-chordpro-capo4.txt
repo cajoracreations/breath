@@ -1,7 +1,7 @@
 {title: Let Everything That Has Breath Praise the Lord}
 {artist: Grace in the Glitch}
 {key: E}
-{tempo: 152}
+{tempo: 148}
 {capo: 4}
 {comment: Chords AI-detected from the recording. Guitarists, please suggest fixes!}
 {comment: Music and Lyrics by Jennifer Leigh Nelson (c) 2026 Cajora Creations, LLC}
@@ -13,26 +13,26 @@
 [Am]From the dawn [C]to the dusk
 [C]You are holy
 [C]You are just
-[C]Every heartbeat
+[C]Every [Am]heartbeat
 [Am]Every breath
-[Am]Sings a story [F]of Your faithfulness
+[Am]Sings a [F]story of Your faithfulness
 
 {comment: Verse 1 (part 2)}
 [F]Trumpet [C]calling in the sky
 [C]Drums of thunder rolling high
-[C]Every [Am]banner lifted [C]up
-[C]To the [F]name that overflows the cup
+[C]Every [Am]banner [C]lifted up
+[C]To [F]the name that overflows the cup
 
 {comment: Pre-Chorus}
-[F]All [G]creation in [F]one voice
-[F]Every nation
+[G]All creation in [F]one voice
+[F]Every [Am]nation
 [Am]Every tongue [G]rejoices
 
 {comment: Chorus}
-[G]Let everything that [C]has breath praise the Lord
-[C]Let everything that [Am]has breath praise the Lord [F](praise the Lord)
-[F]From the heights [C]of heaven to the ocean floor
-[C]Let [G]everything that [C]has breath [G]praise the Lord
+[G]Let everything [C]that has breath praise the Lord
+[C]Let everything [Am]that has breath praise the Lord [F](praise the Lord)
+[F]From the [C]heights of heaven to the ocean floor
+[C]Let [G]everything [C]that has [G]breath praise the [Am]Lord
 [Am]Praise the Lord
 [F]Praise the [C]Lord
 
@@ -40,13 +40,13 @@
 [C] [G] [Am] [F]
 
 {comment: Verse 2}
-[F]From the harp [C]and the strings
+[F]From the [C]harp and the strings
 [C]To the dance of joyful kings
 [C]From the clash [Am]of cymbals bright
-[Am]To the quiet [F]of the midnight light
+[Am]To the [F]quiet of the midnight light
 
 {comment: Verse 2 (part 2)}
-[F]In [C]the valley
+[C]In the valley
 [C]On the throne
 [C]In the crowd and all alone
 [C]Every [Am]moment
@@ -55,18 +55,18 @@
 
 {comment: Pre-Chorus}
 [G]All creation in one [F]voice
-[F]Every nation
+[F]Every [Am]nation
 [Am]Every tongue [G]rejoices
 
 {comment: Instrumental}
 [G]
 
 {comment: Chorus}
-[G]Let everything that [C]has breath praise the Lord
-[C]Let [G]everything that [Am]has breath praise the Lord [F](hallelujah)
-[F]From the heights [C]of heaven to the ocean floor
-[C]Let [G]everything that has breath praise the Lord
-[Am]Praise the Lord
+[G]Let everything [C]that has breath praise the Lord
+[G]Let everything [Am]that has breath praise the Lord [F](hallelujah)
+[F]From the [C]heights of heaven to the ocean floor
+[C]Let [G]everything that has breath praise the [Am]Lord
+[Am]Praise the [F]Lord
 [F]Praise the [C]Lord
 
 {comment: Instrumental}
@@ -74,39 +74,39 @@
 
 {comment: Bridge}
 [C]Sun [Am]and moon
-[Am]Lift [C]up Your name (lift it high)
+[C]Lift up Your name (lift it high)
 [C]Stars [Am]and storms
-[Am]Declare [F]Your [C]fame
-[C]Every [Am]season
+[F]Declare Your [C]fame
+[Am]Every [F]season
 [F]Joy [C]and pain
-[C]Still [F]this [G]song [Am][F]remains
-[F]This [C]song remains
+[C]Still [G]this [Am]song [F]remains
+[F]This [C]song [Am]remains
 
 {comment: Bridge (part 2)}
 [Am]Praise Him in the battle
-[Am]Praise Him in the calm
+[Am]Praise Him in [G]the calm
 [G]Praise Him in the silence
-[G]Praise Him with a shout [F]and psalm
+[G]Praise Him with a [F]shout and psalm
 [F]Praise Him with the strong
 [F]Praise Him with the weak
-[F]Every [Am]heart awakened now [G]will [F]sing
+[F]Every [Am]heart awakened [G]now will [F]sing
 
 {comment: Chorus}
 [F]Let everything that [G?]has breath praise the Lord
-[G?]Let [C?]everything that has breath praise [Am?]the Lord (oh we [F?]praise)
+[G?]Let [C?]everything that has breath [Am?]praise the Lord (oh we [F?]praise)
 [F?]From the [C]heights of heaven to the ocean floor
 [C]Let [G]everything that has breath praise the Lord
 [G]Praise the [Am]Lord
-[Am]Praise the Lord
+[Am]Praise the [F]Lord
 
 {comment: Final Chorus}
-[F]Let everything that [C]has breath praise the [G]Lord
-[G]Let everything that [Am]has breath praise the Lord [F](hallelujah)
-[F]From the rising [C]sun to forevermore
-[C]Let [G]everything that has breath praise the Lord
+[F]Let everything [C]that has breath praise the [G]Lord
+[G]Let everything [Am]that has breath praise the Lord [F](hallelujah)
+[F]From the [C]rising sun to forevermore
+[C]Let [G]everything that has breath praise the [Am]Lord
 [Am]Praise the [F]Lord
 [F]Praise the [C]Lord [G](yeah)
 [G]Praise the [Am]Lord
 
 {comment: Outro}
-[Am] [F] [C] [G] [Am] [F]
+[F] [C] [G] [Am] [F]
